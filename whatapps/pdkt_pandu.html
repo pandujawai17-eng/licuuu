@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hai licuu — dari Pandu</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #faf7f7;
+      color: #222;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+      transition: background 1s ease;
+    }
+
+    h1 {
+      font-weight: 500;
+      text-align: center;
+      font-size: 22px;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      animation-delay: 0.3s;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 16px;
+      margin: 28px 0;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      animation-delay: 0.8s;
+    }
+
+    .gallery img {
+      width: 160px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      transform: translateY(10px);
+      transition: transform 0.6s ease, box-shadow 0.4s ease;
+    }
+
+    .gallery img:hover {
+      transform: translateY(0);
+      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.15);
+    }
+
+    .cta {
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      animation-delay: 1.4s;
+    }
+
+    .btn {
+      background: #222;
+      color: white;
+      border: none;
+      padding: 12px 26px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: background 0.3s ease, transform 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background: #444;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 24px;
+      font-size: 14px;
+      color: #555;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      animation-delay: 1.8s;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>hai licuu, capek ah bolak balik ig mending move ke wa yuk</h1>
+
+  <div class="gallery">
+    <img src="foto foto ultraman lucu.jpg" alt="Foto 1 Pandu">
+    <img src="images.jpeg" alt="Foto 2 Pandu">
+  </div>
+
+  <div class="cta">
+    <a href="https://wa.me/6283150430803?text=hai%20pandu%20aku%20licu" class="btn" target="_blank">hai pandu aku licuu yang lucuuu</a>
+  </div>
+
+  <footer>dari Pandu</footer>
+</body>
+</html>
